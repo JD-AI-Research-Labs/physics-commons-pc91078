@@ -35,3 +35,33 @@ The first proof uses translations of a limiting kernel. To work at finite magnif
 - Complete review of the revised paper. Checked the original problem and inputs again, including the two orders of limits, (K1), the shifted density term in (23), and the terminal coefficient. Recomputed the jump and normalization in (M1)–(M3), the factors on both translated terms, the inverse in the weighted space and the four cutoff derivatives in (Pow7). Checked the contour estimate in both tails, absorption with constants independent of the slope parameter and passage from a weighted norm to (Pow1) and (Pow8). Independent readings found no remaining issue. The new estimate gives a positive exponent with no explicit numerical claim.
 
 For a separate check of the transform, replace the weight by $\exp(\nu s)$ between two compact cutoffs. The shift in a function of $s+\log t$ contributes $t^{-\nu}$, whereas a shift in the weight itself contributes $t^\nu$. Setting $\nu=0$ must recover (P3). In the amplitude equation the profile $A$ must give exactly $E$ at zero frequency. Both tests give these values.
+
+## Finite networks, 27 December 2026
+
+The question takes the network size limit first. A separate investigation asked what survives if the window closes at the same time as the number of sites grows. The chain comparison and pair variational formula of Zhang and Cui are the starting point for this extension.
+
+A direct use of the continuum saddle left a logarithmic error. Integrating its flux over pairs of quantile cells gave a finite upper bound with an explicit next term. For the lower bound the first cubic comparison had the wrong sign on short gaps. A test near the diagonal restores a supporting line, and a second wider test cancels an empirical sum that could otherwise dominate on sparsely populated scales. This gives summable errors at both reservoirs. Keeping a bounded number of scales free for extra tests removes the logarithmic loss from the count scale. Finally an array supported on adjacent pairs supplies a quadratic penalty for deviations of ordinary gaps, and the cubic remainder controls their exceptional neighbors.
+
+### Audit of the extension
+
+1. **Integration and scope.** Checked the compression and the constants in the inverse-gap chain against the source formula. In the first combined draft the weaker counting cutoff remained in the introduction to the preliminary argument. Distinguished it from the improved theorem and the two uses of the counting test. Clarified the exception for excess counts in the taper estimate, the treatment of crossing gaps, the $n\ge2$ convention in the spacing integrals and the order of the arguments. Consolidated repeated derivative estimates into references to (K1)–(K5).
+2. **Revised full paper.** Rechecked the continuum inputs, coefficient and power argument along with the finite bounds. Verified the signs of both endpoint quadratures, omitted incident energies, scale changes, short and wide test costs, summability over dyadic shells, integrations against the empirical law, both conventions at ties and the fixed-size perturbation limit. Recomputed the two individual factors $2/3$ from the logarithmic range and $2/n$ from the Fano normalization. Checked necessity of the scale with both the integrality obstruction and the added-leaf examples. The gain for the adjacent pair test keeps a strict cubic remainder since $57/160>1/3$. The discrete estimate weights repeated gaps even when the occupation interval gives them zero length. No remaining error was found in the complete review.
+
+### Exact checks
+
+Run **python3 verify.py** in the repository root with Python 3.10 or later, without optimization. Only the standard library is needed. The output was
+
+~~~
+Rational profile substitutions 1215
+Full generator vs compressed pairs 20
+PASS
+~~~
+
+The first group checks the three coefficients in (P3), the product and lower inequality in (22) and the shifted profile expansion in (23), with rational values of $t^{1/4}$, profile data, amplitudes and derivatives. These are local substitutions, not approximations to the boundary value problem.
+
+For the second group write $Q$ for the generator on all binary states, $J$ for the matrix of rates of successful injections, $\pi$ for the stationary row and $j=\pi J\mathbf1$. Differentiating the eigenvalue at zero for $Q+(\exp(z)-1)J$ gives
+$$
+ Qv=j\mathbf1-J\mathbf1,\qquad \pi v=0,\qquad
+ F=1+2\pi Jv/j .
+$$
+The Perron eigenvalue near zero is simple by irreducibility, and the tilted semigroup weights each counted transition by $\exp(z)$. Thus this calculation uses the injection definition directly. The script constructs the compressed energy independently and compares the two answers for one through five sites, including unequal rates, reversal and the equal-spacing value. The exact checks supplement the proof and do not certify its limiting arguments.
