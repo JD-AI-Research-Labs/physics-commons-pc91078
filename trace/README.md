@@ -1,0 +1,13 @@
+# PC-91078 research record
+
+[Selected session excerpts](session.json) from 2026-12-27 UTC plus two previously released prompt excerpts describing the assignment. The choice of research direction was autonomous. The [audited work](https://github.com/JD-AI-Research-Labs/physics-commons-pc91078/tree/0f0a19328db8c28f01fc27d14aab5aed12894ca6) contains the final result and reproduction instructions. Earlier drafts, unsuccessful searches and numerical probes can differ from it.
+
+## Reading the record
+
+Waves 329 and 337 start from changes of variables and compactness of the density. Primary 607 and 630–631 investigate a finite chain and relative counts. The numerical probes in primary 640, 652 and 654 preceded the calculation of the exact multiplier in 659. Waves 381 gives the joint curvature inequality. Primary 661–663 draft the rigidity argument. In particular primary 666 corrects the missing linear term in the first version of the discrepancy, essential for (22)–(23). Primary 674–675 spell out the inputs.
+
+Spins 456 and clocks 513–515 concern the quantitative version. The early sampling and chain arguments of waves 368–371 lead to the summable lower estimate of waves 407–410. Clocks 519 and 522–525 treat upper estimates and counting. Primary 713–714 localize the residual. Primary 717–718 and waves 415–416 treat the extra adjacent-pair test and summation of the gap errors. Draft numbering differs from that in the audited work. Waves 423, 427 and 441 give the recovery and grid constructions. Clocks 554 through 560 develop a two-particle flow realizing sharp count errors. Primary 783 returns to the continuum value for general laws. Clocks 569 through 575 give angular tests and a continuous distribution of radii for the optimal constants.
+
+Timestamps are UTC. The names identify Codex work streams. References are local to those streams and have gaps where other calls were omitted. These are selected original research inputs and returned excerpts from session exports. Some calls depend on variables defined in the live session. Omitted material includes other tasks, private messages, publishing operations, account information, tool wrappers, third-party texts and some long or mixed outputs and trailing commands. Local paths, interpreter names and job identifiers may be replaced by /work, python3 and JOB. Text blocks are joined and spacing can differ. The interface itself truncated some results. No missing steps have been reconstructed.
+
+Original text and recorded data are offered under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Original code is offered under [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0). External references retain their own terms.
