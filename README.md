@@ -57,6 +57,18 @@ At accuracy $F-F_n=O(n^{-2})$ this gives relative counting at $z=1$ all the way 
 $\max(r^\theta,1/(nr^{3/2}))\le t\le t_0$
 with some fixed $\theta,t_0>0$, there are chains with $\tau\asymp t$ and a scaled count error at $z=1$ of order $\sqrt{t\log(e/t)}$ in either direction. A similar bound with matching examples holds for the continuum design value $C(\nu)-C$ in place of the network error $n(F-F_n)+1/n$.
 
+**Exact constant for several thresholds.** If $\tau\to0$, $n^2(F-F_n)\to\infty$ and $r^\theta=O(\tau)$ for sufficiently small fixed $\theta>0$, set $\ell=\sqrt{C/E}$. For any finite family of distinct $z_i>0$ the vector
+$$
+     X_i=\frac{\nu([0,rz_i])/r^{3/2}-2z_i^{3/2}/(3\ell)}
+                       {z_i^{3/4}}
+$$
+satisfies
+$$
+      \limsup\frac{\|X\|_2}{\sqrt{\tau\log(1/\tau)}}
+                        \le \frac{1}{\sqrt{4\pi\ell^3}} .
+$$
+Chains attain this bound in every direction. With $\tau$ replaced by $(C(\nu)-C)/r^{3/2}$ the corresponding continuum constant is $1/\sqrt{2\pi\ell^3}$. At bounded $n^2(F-F_n)$ we claim only the order of the error above.
+
 **Spacing.** For the gaps $h_i$ of the sorted means, including the two reservoirs, we find
 $$
      n^2\sum_{i=1}^{n+1}h_i^3=\frac{4C}{3E}\log n
@@ -86,6 +98,7 @@ The finite results are separate from the proof of the conjecture. They use the c
 | Final bounds | [Local residual](local.md), [adjacent pair test](gap-test.md), [summing the gaps](gap-sum.md) | (N1)–(N3), (G4)–(G12) |
 | Sharp examples | [Changing one group of cells](regrid.md), [two-particle flow](stream.md) | (Grid1), (Dip1)–(Dip16) |
 | Continuum stability | [Recovery by finite chains](recovery.md), [arbitrary designs](designs.md) | (Rec1)–(Rec7), (Des1)–(Des2) |
+| Exact constants | [Angular tests and simultaneous transfers](angle.md) | (Ang1)–(Ang10) |
 
 The first counting bound uses an error term containing $\log(2n)/n$. Apply (N1) to the same test to obtain the displayed site estimate with $1/n$ as in (G11). The sharp examples use this improved error. For arbitrary continuum laws we first approximate the law by a sequence of chains and then use the same flow to prove sharpness directly in the continuum problem.
 
