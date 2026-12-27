@@ -53,6 +53,10 @@ $$
 $$
 At accuracy $F-F_n=O(n^{-2})$ this gives relative counting at $z=1$ all the way down to $r\gg n^{-2/3}$ as $r\to0$. At $r$ of order $n^{-2/3}$ even the predicted count can be nonintegral and bounded. For larger excess noise the scale in $\tau$ is also necessary in general. See [the examples](local.md).
 
+**Sharpness of the error.** The factor $\sqrt{\log(e/\tau)}$ is necessary, even for chains with $F-F_n=O(n^{-2})$. More precisely, for sufficiently small $r$ and
+$\max(r^\theta,1/(nr^{3/2}))\le t\le t_0$
+with some fixed $\theta,t_0>0$, there are chains with $\tau\asymp t$ and a scaled count error at $z=1$ of order $\sqrt{t\log(e/t)}$ in either direction. A similar bound with matching examples holds for the continuum design value $C(\nu)-C$ in place of the network error $n(F-F_n)+1/n$.
+
 **Spacing.** For the gaps $h_i$ of the sorted means, including the two reservoirs, we find
 $$
      n^2\sum_{i=1}^{n+1}h_i^3=\frac{4C}{3E}\log n
@@ -80,8 +84,10 @@ The finite results are separate from the proof of the conjecture. They use the c
 | First logarithmic expansion | [Upper](sharp.md), [site sampling](sampling.md), [lower](matching.md), [evaluation](expansion.md), [spacing](spacing.md) | (Q6)–(Q13), (L1)–(L15), (F23)–(F24), (G1)–(G3) |
 | Quantitative estimates | [Counting test](site-rate.md), [summable upper errors](sharp-upper.md), [summable lower errors](sharp-lower.md) | (Pow9)–(Pow12), (SL1)–(SL11) |
 | Final bounds | [Local residual](local.md), [adjacent pair test](gap-test.md), [summing the gaps](gap-sum.md) | (N1)–(N3), (G4)–(G12) |
+| Sharp examples | [Changing one group of cells](regrid.md), [two-particle flow](stream.md) | (Grid1), (Dip1)–(Dip16) |
+| Continuum stability | [Recovery by finite chains](recovery.md), [arbitrary designs](designs.md) | (Rec1)–(Rec7), (Des1)–(Des2) |
 
-The first counting bound uses an error term containing $\log(2n)/n$. Apply (N1) to the same test to obtain the displayed site estimate with $1/n$ as in (G11). The last two stages use the earlier bounds only in their preliminary forms.
+The first counting bound uses an error term containing $\log(2n)/n$. Apply (N1) to the same test to obtain the displayed site estimate with $1/n$ as in (G11). The sharp examples use this improved error. For arbitrary continuum laws we first approximate the law by a sequence of chains and then use the same flow to prove sharpness directly in the continuum problem.
 
 Run **python3 verify.py** from this directory with Python 3.10 or later. This checks exact algebra on rational inputs and compares the finite pair formula with direct full generator calculations for small chains. It is an auxiliary check. The limiting statements rely on the analytic proof.
 
