@@ -25,6 +25,8 @@ $$
 $$
 Reflection gives the same law at the full reservoir. No assumption about a density, slow variation, or the existence of the endpoint limit enters the theorem. The integral statement controls all measurable occupation windows inside a fixed rescaled interval simultaneously.
 
+**Rate.** For some $\gamma>0$ the displayed density error is $O_T(r^\gamma)$, so the remainder in the reservoir mass is $O(r^{3/2+\gamma})$. This is an existence result for a positive exponent. We do not give a numerical value or an optimal exponent.
+
 ## What selects the power law?
 
 [Zhang and Cui](https://github.com/OpenRSI-Foundation/physics-commons/issues/9553) derived the continuum problem and the profile. [Soga](https://github.com/OpenRSI-Foundation/physics-commons/issues/10221) established saturation of row energy for every magnified limit at the reservoir and determined the answer for homogeneous limits. [Kuang](https://github.com/OpenRSI-Foundation/physics-commons/issues/10391) bounded the coefficient error in terms of a finite-scale shape error. The remaining question is why a nonhomogeneous limit is impossible.
@@ -41,5 +43,7 @@ This is an analytic proof for expert review. All steps can be checked in the fol
 4. [Curvature](curvature.md) proves the joint inequality (K1), separated derivative bounds and trace identities (K2)–(K5).
 5. [Profile](profile.md) proves the one-dimensional multiplier identity and strict bound (P1)–(P4).
 6. [Rigidity](rigidity.md) combines the estimates in (18)–(24), identifies every tangent and proves the theorem.
+
+7. [Quadratic control of section errors](moments-rate.md) and [the rate proof](rates.md) give the additional estimates (M1)–(M3) and (Pow1)–(Pow8). These use only the estimates and identities through (22) of the main argument, together with the finite row equality.
 
 Jacob Damböck initiated the project and authorized autonomous research. OpenAI Codex (GPT-6) and collaborating agents performed the research, derivation, writing and checks. Original material is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Linked works retain their licenses.
